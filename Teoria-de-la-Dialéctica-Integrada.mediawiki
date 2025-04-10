@@ -1,0 +1,23 @@
+# Dialéctica Integrada
+
+**Dialéctica Integrada** es una teoría creada por **Osiris Adán González Rodríguez** que plantea una forma avanzada de pensamiento relacional, integrando múltiples niveles de análisis dialéctico: micro, meso y macro.
+
+Su propósito es ofrecer una arquitectura lógica funcional para interpretar, diagnosticar y transformar realidades complejas de forma estructurada y verificable.
+
+## Relación con el Verificador Dialéctico
+
+El **Verificador Dialéctico** es una herramienta lógica basada en esta teoría. Tiene como objetivo:
+
+- Generar soluciones múltiples (tesis)
+- Evaluar críticamente sus errores (antítesis)
+- Integrar la mejor síntesis posible
+
+Este enfoque no es solo computacional, sino epistemológico. Cada verificación realizada representa una operación concreta de la Dialéctica Integrada aplicada.
+
+## Recursos clave
+
+- [Roadmap Oficial del Verificador Dialéctico](./Roadmap-Oficial)
+- [Repositorio Principal](https://github.com/OGR23-TDI/verificador-dialectico)
+- [Sitio Web del Proyecto](https://ogr23-tdi.github.io/verificador-dialectico)
+[Roadmap-Oficial.md](https://github.com/user-attachments/files/19694664/Roadmap-Oficial.md)
+[Dialéctica-Integrada.md](https://github.com/user-attachments/files/19694677/Dialectica-Integrada.md)
